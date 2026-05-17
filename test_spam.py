@@ -10,7 +10,7 @@ def main():
         
         if message.lower() == 'exit':
             break
-            
+            #hai
         if not message.strip():
             continue
             
